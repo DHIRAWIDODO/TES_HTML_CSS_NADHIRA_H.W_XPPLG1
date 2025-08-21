@@ -1,0 +1,72 @@
+:root {
+  --blue: #3267B1;
+  --blue-light: #6FA8DC;
+  --gray: #666666;
+  --white: #FFFFFF;
+}
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: var(--white);
+  color: var(--gray);
+  margin: 0;
+  padding: 40px;
+  line-height: 1.6;
+  align-items: center;
+}
+
+.container {
+  max-width: 800px;  
+  margin: 0 auto;     
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  color: var(--blue);
+  font-size: 2.5em;
+  margin-bottom: 10px;
+}
+
+h2 {
+  color: var(--blue-light);
+  margin-top: 30px;
+  font-size: 1.5em;
+  border-left: 6px solid var(--blue);
+  padding-left: 10px;
+}
+
+p {
+  font-size: 1.1em;
+  text-align: left;
+  color: var(--blue);
+  margin-bottom: 30px;
+}
+
+ul, ol {
+  max-width: 600px;
+  padding: 20px;
+  border-radius: 10px;
+  background: var(--blue-light);
+  color: var(--white);
+  ;
+}
+
+li {
+  margin:  0;
+}
+
+a {
+  color: var(--white);
+  background: var(--blue-light);
+  padding: 6px 12px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s ease;
+}
+
+a:hover {
+  background: var(--blue);
+  transform: scale(1.05);
+}
